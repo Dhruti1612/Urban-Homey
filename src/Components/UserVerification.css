@@ -1,0 +1,670 @@
+* {
+  box-sizing: border-box;
+}
+
+.user-verification-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  padding: 35px;
+  font-family: Arial, sans-serif;
+}
+
+.uv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.add-btn {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.uv-header span {
+  color: #7c3aed;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.uv-header h1 {
+  margin: 8px 0;
+  color: #111827;
+  font-size: 34px;
+}
+
+.uv-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+.uv-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.uv-stat-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.uv-stat-card h3 {
+  font-size: 32px;
+  margin: 0;
+  color: #111827;
+}
+
+.uv-stat-card p {
+  color: #6b7280;
+  margin: 8px 0 0;
+}
+
+.verified-card h3 {
+  color: #16a34a;
+}
+
+.pending-card h3 {
+  color: #f59e0b;
+}
+
+.rejected-card h3 {
+  color: #dc2626;
+}
+
+.uv-table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.uv-table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.uv-table-top h2 {
+  margin: 0;
+  color: #111827;
+}
+
+.uv-table-top input {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  width: 260px;
+}
+
+.uv-table-top input:focus {
+  border-color: #7c3aed;
+}
+
+.uv-table-responsive {
+  overflow-x: auto;
+}
+
+.uv-table-responsive table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1300px;
+}
+
+.uv-table-responsive thead {
+  background: #f3f4f6;
+}
+
+.uv-table-responsive th,
+.uv-table-responsive td {
+  padding: 16px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.uv-table-responsive th {
+  color: #374151;
+  font-weight: 800;
+}
+
+.uv-table-responsive td {
+  color: #4b5563;
+}
+
+.uv-table-responsive tbody tr:hover {
+  background: #faf7ff;
+}
+
+.uv-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.uv-avatar {
+  width: 38px;
+  height: 38px;
+  background: #ede9fe;
+  color: #7c3aed;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.uv-selfie-image {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.uv-document-image {
+  width: 115px;
+  height: 72px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.uv-selfie-image:hover,
+.uv-document-image:hover {
+  transform: scale(1.08);
+  border-color: #7c3aed;
+  box-shadow: 0 8px 18px rgba(124, 58, 237, 0.18);
+}
+
+.uv-status,
+.uv-match,
+.uv-approved-by {
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 12px;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.uv-status.verified {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.uv-status.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.uv-status.rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.uv-match.matched {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.uv-match.review {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.uv-match.mismatch {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.uv-approved-by {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.uv-action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.uv-action-buttons button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uv-view-btn {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.uv-approve-btn {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.uv-reject-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.uv-action-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+/* Image Modal */
+
+.uv-image-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  padding: 20px;
+}
+
+.uv-image-modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.uv-image-modal-content img {
+  width: auto;
+  max-width: 100%;
+  max-height: 85vh;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.uv-close-modal {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.uv-close-modal:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* User Details Modal */
+
+.uv-user-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99998;
+  padding: 20px;
+}
+
+.uv-user-modal-card {
+  width: 100%;
+  max-width: 760px;
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.uv-close-user {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #dc2626;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.uv-user-modal-card h2 {
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+.uv-profile-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #faf7ff;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+.uv-profile-row img {
+  width: 80px;
+  height: 80px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.uv-profile-row h3 {
+  margin: 0 0 8px;
+  color: #111827;
+}
+
+.uv-detail-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.uv-detail-list p {
+  margin: 0;
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #374151;
+}
+
+.uv-detail-list svg {
+  color: #7c3aed;
+}
+
+.uv-doc-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.uv-doc-preview h4 {
+  margin: 0 0 10px;
+  color: #111827;
+}
+
+.uv-doc-preview img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid #e5e7eb;
+}
+
+/* Confirm Popup */
+
+.uv-confirm-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100000;
+  padding: 20px;
+}
+
+.uv-confirm-card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+  position: relative;
+  text-align: center;
+}
+
+.uv-confirm-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.uv-confirm-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.uv-confirm-icon.approve {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.uv-confirm-icon.reject {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.uv-confirm-card h2 {
+  color: #111827;
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+
+.uv-confirm-card p {
+  color: #6b7280;
+}
+
+.uv-confirm-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.uv-confirm-actions button {
+  flex: 1;
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.uv-cancel-btn {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.uv-final-approve {
+  background: #16a34a;
+  color: white;
+}
+
+.uv-final-reject {
+  background: #dc2626;
+  color: white;
+}
+
+.uv-filter-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.uv-filter-box input,
+.uv-filter-box select {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+}
+
+.uv-filter-box input {
+  width: 260px;
+}
+
+.uv-filter-box select {
+  background: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.uv-filter-box input:focus,
+.uv-filter-box select:focus {
+  border-color: #7c3aed;
+}
+
+.uv-pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.uv-pagination button {
+  border: none;
+  padding: 9px 14px;
+  border-radius: 9px;
+  background: #f3f4f6;
+  color: #374151;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.uv-pagination button:hover {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.uv-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.uv-pagination .active-page {
+  background: #7c3aed;
+  color: white;
+}
+
+.uv-no-data {
+  text-align: center;
+  padding: 30px;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .uv-filter-box {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .uv-filter-box input,
+  .uv-filter-box select {
+    width: 100%;
+  }
+
+  .uv-pagination {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .uv-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .uv-stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .uv-table-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .uv-table-top input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .uv-doc-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .uv-profile-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .uv-confirm-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .user-verification-page {
+    padding: 18px;
+  }
+
+  .uv-header h1 {
+    font-size: 28px;
+  }
+
+  .uv-stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .uv-stat-card,
+  .uv-table-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,214 @@
+.subscription-page-plan {
+  min-height: 100vh;
+   background: #f8f7ff;
+
+  padding: 50px 6%;
+  font-family: Arial, sans-serif;
+}
+
+.subscription-container-plan h1 {
+  font-size: 42px;
+  color: #2b2b2b;
+  margin-bottom: 10px;
+}
+
+.subtitle-plan {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 50px;
+}
+
+.plans-plan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.plan-card-plan {
+  background: white;
+  border: 1px solid #e2cfc5;
+  border-radius: 22px;
+  padding: 35px;
+  position: relative;
+  transition: all 0.4s ease;
+  transform: scale(1.04);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.plan-card-plan:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+  border: 2px solid #8b5cf6;
+  cursor: pointer;
+}
+
+.plan-card-plan h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.plan-card-plan p {
+  color: #666;
+}
+
+.plan-card-plan h1 {
+  font-size: 42px;
+  margin: 25px 0;
+  background: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #3b82f6
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.plan-card-plan h1 span {
+  font-size: 16px;
+  color: #666;
+  -webkit-text-fill-color: #666;
+}
+
+.plan-card-plan ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.plan-card-plan li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  color: #333;
+}
+
+.plan-card-plan li svg {
+  color: #2f7a45;
+}
+
+.disabled-plan {
+  color: #999;
+}
+
+.disabled-plan svg {
+  color: #999 !important;
+}
+
+.premium-plan {
+  border: 2px solid #e2cfc5;
+  background: linear-gradient(
+    to bottom,
+    rgba(139, 92, 246, 0.04),
+    rgba(59, 130, 246, 0.04)
+  );
+}
+
+.badge-plan {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #3b82f6
+  );
+  color: white;
+  padding: 7px 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.gem-icon-plan {
+  font-size: 28px;
+  color: #8b5cf6;
+}
+
+.current-btn-plan,
+.upgrade-btn-plan,
+.contact-btn-plan {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.current-btn-plan {
+  background: white;
+  border: 1px solid #8b5cf6;
+  color: #8b5cf6;
+}
+.current-btn-plan:hover
+{
+background: #8b5cf6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+.upgrade-btn-plan {
+ background: white;
+  border: 1px solid #8b5cf6;
+  color: #8b5cf6;
+}
+
+.upgrade-btn-plan:hover {
+  background: #8b5cf6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+.contact-btn-plan {
+  background: white;
+  border: 1px solid #8b5cf6;
+  color: #8b5cf6;
+}
+
+.contact-btn-plan:hover {
+  background: #8b5cf6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+@media (max-width: 992px) {
+  .plans-plan {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-plan {
+    transform: none;
+  }
+
+  .subscription-container-plan h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 576px) {
+  .subscription-page-plan {
+    padding: 30px 20px;
+  }
+
+  .subscription-container-plan h1 {
+    font-size: 28px;
+  }
+
+  .subtitle-plan {
+    font-size: 15px;
+  }
+
+  .plan-card-plan {
+    padding: 25px;
+  }
+
+  .plan-card-plan h1 {
+    font-size: 34px;
+  }
+}

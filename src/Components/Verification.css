@@ -1,0 +1,439 @@
+* {
+  box-sizing: border-box;
+}
+
+.verification-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #f6f1ff, #effdf7);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.verification-wrapper {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 30px;
+}
+
+/* LEFT SECTION */
+
+.verify-left {
+  background: linear-gradient(160deg, #6d28d9, #8b5cf6);
+  color: white;
+  padding: 45px;
+  border-radius: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.step-text {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.verify-left h1 {
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.verify-left h1 span {
+  color: #ffe16b;
+}
+
+.verify-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+.benefit-card {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 16px;
+}
+
+.benefit-icon {
+  width: 45px;
+  height: 45px;
+  background: white;
+  color: #6d28d9;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.benefit-card h4 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.benefit-card p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.room-box {
+  margin-top: 35px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  font-size: 55px;
+}
+
+/* FORM CARD */
+
+.verify-card {
+  background: white;
+  padding: 42px;
+  border-radius: 32px;
+  box-shadow: 0 25px 70px rgba(109, 40, 217, 0.14);
+  text-align: center;
+}
+
+.top-icon {
+  width: 76px;
+  height: 76px;
+  margin: auto;
+  background: linear-gradient(135deg, #7c3aed, #22c55e);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+}
+
+.verify-card h2 {
+  font-size: 34px;
+  margin: 20px 0 8px;
+  color: #1f2937;
+}
+
+.verify-card > p {
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+.verify-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.verify-card input,
+.verify-card select {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 15px;
+  outline: none;
+  background: #fafafa;
+}
+
+.verify-card input:focus,
+.verify-card select:focus {
+  border-color: #8b5cf6;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+}
+
+.id-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.id-buttons  button ,
+.id-buttons .active-id{
+  border: 1px solid #e5e7eb;
+  background: white;
+  padding: 13px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+}
+
+
+.id-buttons button:hover {
+  background: #f3edff;
+  color: #6d28d9;
+  border-color: #8b5cf6;
+}
+
+.upload-area {
+  border: 2px dashed #a78bfa;
+  background: #faf7ff;
+  border-radius: 22px;
+  padding: 28px;
+  cursor: pointer;
+}
+
+.upload-area input {
+  display: none;
+}
+
+.upload-icon {
+  font-size: 38px;
+}
+
+.upload-area h4 {
+  margin: 8px 0 4px;
+  color: #4c1d95;
+}
+
+.upload-area p {
+  margin: 0 0 12px;
+  color: #777;
+  font-size: 13px;
+}
+
+.upload-area span {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #7c3aed;
+  color: white;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.file-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f3ff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.file-preview strong {
+  color: #4c1d95;
+  font-size: 14px;
+}
+
+.file-preview p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #777;
+}
+
+.file-preview span {
+  font-size: 22px;
+  cursor: pointer;
+  color: #777;
+}
+
+.secure-note {
+  background: #ecfdf5;
+  color: #047857;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.submit-btn {
+  padding: 17px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6d28d9, #8b5cf6);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(109, 40, 217, 0.3);
+}
+
+/* SUCCESS PAGE */
+
+.success-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  border-radius: 34px;
+  padding: 55px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 40px;
+  box-shadow: 0 25px 70px rgba(34, 197, 94, 0.15);
+}
+
+.success-left {
+  min-height: 360px;
+  background: linear-gradient(135deg, #dcfce7, #f0fdf4);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 150px;
+}
+
+.shield-success {
+  position: absolute;
+  right: 80px;
+  bottom: 70px;
+  font-size: 60px;
+}
+
+.submitted-badge {
+  display: inline-block;
+  background: #dcfce7;
+  color: #16a34a;
+  padding: 10px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.success-right h1 {
+  font-size: 46px;
+  margin: 20px 0 10px;
+  color: #111827;
+}
+
+.success-right h1 span {
+  color: #16a34a;
+}
+
+.success-right p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.next-box {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  padding: 18px;
+  border-radius: 18px;
+  margin: 25px 0;
+}
+
+.next-box strong {
+  color: #047857;
+}
+
+.progress-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 28px 0;
+  text-align: center;
+}
+
+.step-circle {
+  width: 58px;
+  height: 58px;
+  margin: auto;
+  border-radius: 18px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.step-circle.active {
+  background: #dcfce7;
+}
+
+.progress-steps h4 {
+  margin: 10px 0 4px;
+  color: #111827;
+}
+
+.progress-steps p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.back-btn {
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  background: #111827;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .verification-wrapper,
+  .success-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .verify-left {
+    text-align: center;
+  }
+
+  .benefit-card {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .verification-page {
+    padding: 18px;
+  }
+
+  .verify-left,
+  .verify-card,
+  .success-wrapper {
+    padding: 25px;
+    border-radius: 24px;
+  }
+
+  .verify-left h1,
+  .success-right h1 {
+    font-size: 34px;
+  }
+
+  .verify-card h2 {
+    font-size: 27px;
+  }
+
+  .id-buttons,
+  .progress-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .success-left {
+    min-height: 230px;
+    font-size: 100px;
+  }
+
+  .shield-success {
+    right: 45px;
+    bottom: 45px;
+    font-size: 45px;
+  }
+}

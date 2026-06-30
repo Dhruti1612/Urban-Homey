@@ -1,0 +1,500 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.support-details-container{
+    min-height:100vh;
+    padding:25px;
+    background:linear-gradient(135deg,#f5f3ff,#eef4ff);
+}
+
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.back-button{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    border:none;
+    background:white;
+    color:#6d28d9;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(139,92,246,.12);
+    transition:.3s;
+}
+
+.back-button:hover{
+    transform:translateY(-2px);
+    background:#8b5cf6;
+    color:white;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.details-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.details-header h1{
+    color:#312e81;
+    font-size:34px;
+}
+
+.status-badge{
+    padding:10px 18px;
+    border-radius:30px;
+    color:white;
+    font-weight:600;
+    font-size:14px;
+}
+
+.status-badge.open{
+    background:#3b82f6;
+}
+
+.status-badge.in-progress{
+    background:#f59e0b;
+}
+
+.status-badge.resolved{
+    background:#10b981;
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.details-grid{
+    display:grid;
+    grid-template-columns:300px 1fr 320px;
+    gap:25px;
+    align-items:start;
+}
+
+/* ==========================
+   COMMON CARD
+========================== */
+
+.customer-card,
+.chat-card,
+.ticket-card{
+
+    background:rgba(255,255,255,.9);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    border:1px solid rgba(139,92,246,.12);
+
+    box-shadow:0 20px 45px rgba(139,92,246,.08);
+
+    padding:25px;
+}
+
+.customer-card h2,
+.ticket-card h2{
+    margin-bottom:22px;
+    color:#312e81;
+}
+
+/* ==========================
+   CUSTOMER
+========================== */
+
+.customer-avatar{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#8b5cf6,#3b82f6);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.info-row{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:18px;
+
+    color:#4b5563;
+
+    font-size:15px;
+}
+
+.info-row svg{
+    color:#8b5cf6;
+    font-size:18px;
+}
+
+.customer-card hr{
+
+    border:none;
+    border-top:1px solid #ececec;
+
+    margin:20px 0;
+}
+
+/* ==========================
+   CHAT
+========================== */
+
+.chat-card{
+    display:flex;
+    flex-direction:column;
+    height:700px;
+}
+
+.chat-header{
+
+    font-size:22px;
+    font-weight:700;
+
+    color:#312e81;
+
+    margin-bottom:20px;
+}
+
+.chat-body{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding-right:8px;
+}
+
+.chat-message{
+
+    display:flex;
+
+    margin-bottom:18px;
+}
+
+.chat-message.customer{
+    justify-content:flex-start;
+}
+
+.chat-message.support{
+    justify-content:flex-end;
+}
+
+.chat-bubble{
+
+    max-width:72%;
+
+    padding:14px 18px;
+
+    border-radius:18px;
+
+    position:relative;
+}
+
+.customer .chat-bubble{
+
+    background:#ede9fe;
+
+    color:#312e81;
+}
+
+.support .chat-bubble{
+
+    background:linear-gradient(135deg,#8b5cf6,#3b82f6);
+
+    color:white;
+}
+
+.chat-bubble p{
+
+    line-height:1.6;
+
+    margin-bottom:8px;
+}
+
+.chat-bubble span{
+
+    font-size:11px;
+
+    opacity:.8;
+
+    float:right;
+}
+
+/* ==========================
+   REPLY BOX
+========================== */
+
+.reply-box{
+
+    margin-top:20px;
+
+    display:flex;
+
+    gap:15px;
+}
+
+.reply-box input{
+
+    flex:1;
+
+    border:1px solid #ddd6fe;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.reply-box input:focus{
+
+    border-color:#8b5cf6;
+
+    box-shadow:0 0 0 4px rgba(139,92,246,.15);
+}
+
+.reply-box button{
+
+    width:60px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#8b5cf6,#3b82f6);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+}
+
+.reply-box button:hover{
+
+    transform:scale(1.06);
+}
+
+/* ==========================
+   TICKET CARD
+========================== */
+
+.ticket-card{
+
+    display:flex;
+    flex-direction:column;
+}
+
+.ticket-card label{
+
+    margin-top:18px;
+    margin-bottom:8px;
+
+    color:#312e81;
+    font-weight:600;
+}
+
+.ticket-card select,
+.ticket-card textarea{
+
+    border:1px solid #ddd6fe;
+
+    border-radius:14px;
+
+    padding:14px;
+
+    outline:none;
+
+    font-size:14px;
+
+    background:white;
+}
+
+.ticket-card select:focus,
+.ticket-card textarea:focus{
+
+    border-color:#8b5cf6;
+}
+
+.ticket-card textarea{
+
+    resize:none;
+
+    height:130px;
+}
+
+.save-btn{
+
+    margin-top:28px;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#8b5cf6,#3b82f6);
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.3s;
+}
+
+.save-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 30px rgba(139,92,246,.25);
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+.chat-body::-webkit-scrollbar{
+    width:8px;
+}
+
+.chat-body::-webkit-scrollbar-thumb{
+
+    background:#c4b5fd;
+
+    border-radius:20px;
+}
+
+.chat-body::-webkit-scrollbar-track{
+
+    background:#f5f5f5;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+
+.details-grid{
+
+grid-template-columns:280px 1fr;
+
+}
+
+.ticket-card{
+
+grid-column:span 2;
+
+}
+
+}
+
+@media(max-width:900px){
+
+.details-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.customer-card,
+.ticket-card{
+
+width:100%;
+}
+
+.chat-card{
+
+height:600px;
+}
+
+}
+
+@media(max-width:600px){
+
+.support-details-container{
+
+padding:15px;
+
+}
+
+.details-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+}
+
+.chat-card{
+
+height:500px;
+}
+
+.chat-bubble{
+
+max-width:90%;
+}
+
+.reply-box{
+
+flex-direction:column;
+}
+
+.reply-box button{
+
+width:100%;
+height:50px;
+}
+
+.back-button{
+
+width:100%;
+justify-content:center;
+}
+
+}
