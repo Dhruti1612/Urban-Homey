@@ -12,6 +12,7 @@ import Subscription from "./Components/Subscription";
 import UserVerification from "./Components/UserVerificatio";
 import Verification from "./Components/Verification";
 import Dashboard from "./Components/Dashboard";
+import Profile from "./Components/Profile";
 import Support from "./Components/Support";
 import SupportDetails from "./Components/SupportDetails";
 
@@ -26,6 +27,7 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/" element={<Dashboard />} />
+        <Route path="/profile" element={ <><Navbar /> <Profile /></>} />
          <Route path="/users/:id" element={ <><Navbar /> <ResidentDetails /></>} />
          <Route path="/listing" element={ <><Navbar /> <MyListings /></>} />
          <Route path="/listing/:id" element={ <><Navbar /> <ListingDetails /></>} />

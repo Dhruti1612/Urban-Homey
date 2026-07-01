@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+.subscription-page-plans {
+  min-height: 100vh;
+  background: #fff7f3;
+  color: #1c1c1c;
+  font-family: "Inter", sans-serif;
+}
+
+.container-plans {
+  padding: 55px 6%;
+}
+
+.header-plans h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.header-plans p {
+  max-width: 720px;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.top-row-plans {
+  margin: 55px 0 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.current-plan-plans {
+  width: 220px;
+  padding: 24px;
+  border: 1px solid #dec9bf;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.badge-plans {
+  width: 52px;
+  height: 52px;
+  background: #cae8d1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #1e4d38;
+}
+
+.current-plan-plans span {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #31533f;
+  font-weight: 700;
+}
+
+.current-plan-plans h3 {
+  font-size: 20px;
+}
+
+.billing-plans {
+  text-align: center;
+}
+
+.toggle-plans {
+  background: #e6dfdb;
+  padding: 5px;
+  border-radius: 30px;
+  display: flex;
+}
+
+.toggle-plans button {
+  border: none;
+  padding: 12px 38px;
+  border-radius: 25px;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toggle-plans .selected-plans {
+  background: #9d4b2d;
+  color: white;
+}
+
+.billin-plans p {
+  color: #9d4b2d;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.plans-plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.plan-card-plans {
+  background: white;
+  border: 1px solid #dec9bf;
+  border-radius: 22px;
+  padding: 34px;
+  min-height: 500px;
+  position: relative;
+}
+
+.plan-card-plans h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+}
+
+.plan-card-plans p {
+  line-height: 1.5;
+  color: #444;
+}
+
+.plan-card-plans h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  margin: 28px 0;
+}
+
+.plan-card-plans h2 small {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+}
+
+.plan-card-plans h2 span {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.plan-card-plans ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plan-card-plans li {
+  margin: 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.plan-card-plans li svg {
+  color: #31533f;
+}
+
+.plan-card-plans .disabled-plans {
+  color: #888;
+}
+
+.premium-plans {
+  border: 2px solid #9d4b2d;
+  transform: scale(1.03);
+}
+
+.best-plans {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #9d4b2d;
+  color: white;
+  padding: 7px 22px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.primary-btn-plans,
+.outline-btn-plans,
+.disabled-btn-plans {
+  width: 100%;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 30px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-btn-plans {
+  background: #9d4b2d;
+  color: white;
+  border: none;
+}
+
+.outline-btn-plans {
+  background: white;
+  border: 1px solid #333;
+}
+
+.disabled-btn-plans {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  cursor: default;
+}
+
+.faq-plans {
+  border-top: 1px solid #dec9bf;
+  margin-top: 48px;
+  padding-top: 45px;
+}
+
+.faq-plans h2 {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  font-size: 32px;
+}
+
+.faq-grid-plans {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 70px;
+  margin-top: 30px;
+}
+
+.faq-grid-plans h4 {
+  font-size: 17px;
+}
+
+.faq-grid-plans p {
+  line-height: 1.6;
+  color: #444;
+}
+
+
+
+@media (max-width: 900px) {
+  .plans-plans,
+  .faq-grid-plans {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-plans {
+    transform: none;
+  }
+
+  .top-row-plans {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  
+}
+
+@media (max-width: 500px) {
+  .header-plans h1 {
+    font-size: 32px;
+  }
+
+  .toggle-plans button {
+    padding: 10px 25px;
+  }
+}

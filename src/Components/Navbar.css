@@ -9,6 +9,7 @@
   height:72px;
   background:white;
   display:flex;
+   justify-content: space-between;
   align-items:center;
   gap:18px;
   padding:0 28px;
@@ -18,6 +19,26 @@
   border-bottom:1px solid #DDD6FE;
   box-shadow:
     0 4px 20px rgba(139,92,246,.08);
+}
+.profile-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: #f3f4f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 20px;
+  color: #374151;
+}
+
+.profile-btn:hover {
+  background: #7c3aed;
+  color: white;
+  transform: scale(1.05);
 }
 
 .logo-container {

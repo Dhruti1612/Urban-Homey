@@ -4,7 +4,8 @@ import {
   FiMenu,
   FiX,
   FiLogIn,
-  FiUserPlus
+  FiUserPlus,
+   FiUser
 } from "react-icons/fi";
 import { useNavigate } from "react-router-dom";
 import logo from "../../src/assets/logo.jpeg"
@@ -28,6 +29,12 @@ function Navbar() {
     Urban Homey
   </h1>
 </div>
+ <button
+    className="profile-btn"
+    onClick={() => navigate("/profile")}
+  >
+    <FiUser />
+  </button>
       </header>
 
       <div className={`sidebar ${open ? "show" : ""}`}>
@@ -38,6 +45,8 @@ function Navbar() {
             <FiX />
           </button>
         </div>
+
+
 
         <ul>
           <li onClick={() => navigate("/")}>Dashboard</li>
